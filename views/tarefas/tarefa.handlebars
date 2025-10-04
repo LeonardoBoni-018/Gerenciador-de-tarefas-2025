@@ -1,0 +1,23 @@
+<div class="container tarefa-page">
+  <!-- Botão para voltar à lista de tarefas -->
+  <a href="/tarefas" class="btn">← Voltar para a lista de tarefas</a>
+  
+  <!-- Título da Tarefa -->
+  <h1>Título da Tarefa:</h1>
+  <p>{{tarefa.titulo}}</p>
+  
+  <!-- Descrição da Tarefa -->
+  <h2>Descrição:</h2>
+  <p>{{tarefa.descrição}}</p>
+
+  <h2>Status:</h2>
+  <p>{{tarefa.status}}</p>
+
+  <h2>Data de criação:</h2>
+  <p>{{tarefa.createdAt}}</p>
+  
+  <!-- Botão para excluir a tarefa -->
+  <form action="/tarefas/excluir/{{tarefa._id}}" method="post">
+    <input type="submit" value="Excluir Tarefa" class="btn excluir-btn">
+  </form>
+</div>

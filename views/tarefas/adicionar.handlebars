@@ -1,0 +1,23 @@
+<h1>Criar Tarefa</h1>
+
+<form action="/tarefas/adicionar" method="post">
+    <div class="form-control">
+        <label for="titulo">Título da tarefa:</label>
+        <input type="text" id="titulo" name="titulo" placeholder="Título da sua tarefa" required>
+    </div>
+    
+    <div class="form-control">
+        <label for="descrição">Descrição da tarefa:</label>
+        <textarea id="descrição" name="descrição" placeholder="Descrição da sua tarefa" required></textarea>
+    </div>
+
+    <div class="form-control">
+        <label for="status">Tarefa já está concluída?</label>
+        <select id="status" name="status" required>
+            <option value="false" selected>Pendente</option>
+            <option value="true">Concluída</option>
+        </select>
+    </div>
+
+    <input type="submit" value="Adicionar" class="btn">
+</form>

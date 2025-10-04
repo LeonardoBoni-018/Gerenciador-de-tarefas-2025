@@ -1,0 +1,20 @@
+<div class="container dashboard">
+  {{#if tarefasVazias}}
+    <div class="tarefa-vazia">
+      <h2>Tarefas ainda não foram adicionadas, <a href="/tarefas/adicionar">clique aqui</a> para criar uma agora!</h2>
+    </div>
+  {{else}}
+    <h2>Tarefas:</h2>
+    <ul>
+      {{#each tarefas}}
+        <li>
+          <strong>{{this.titulo}}</strong>
+          <div class="actions">
+            <a href="/tarefas/tarefa/{{this._id}}" class="btn">Ver detalhes</a>
+            <a href="/tarefas/editar/{{this._id}}" class="btn">Editar tarefa</a>
+          </div>
+        </li>
+      {{/each}}
+    </ul>
+  {{/if}}
+</div>

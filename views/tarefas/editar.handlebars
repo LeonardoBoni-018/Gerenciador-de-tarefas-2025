@@ -1,0 +1,25 @@
+<h1>Editar Tarefa</h1>
+
+<form action="/tarefas/editar" method="post">
+    <input type="hidden" name="id" value="{{tarefa._id}}">
+    
+    <div class="form-control">
+        <label for="titulo">Título da tarefa:</label>
+        <input type="text" id="titulo" name="titulo" value="{{tarefa.titulo}}" required>
+    </div>
+    
+    <div class="form-control">
+        <label for="descrição">Descrição da tarefa:</label>
+        <textarea id="descrição" name="descrição" required>{{tarefa.descrição}}</textarea>
+    </div>
+    
+    <div class="form-control">
+        <label for="status">Tarefa já está concluída?</label>
+        <select id="status" name="status" required>
+            <option value="false" {{#unless tarefa.status}}selected{{/unless}}>Pendente</option>
+            <option value="true" {{#if tarefa.status}}selected{{/if}}>Concluída</option>
+        </select>
+    </div>
+    
+    <input type="submit" value="Editar" class="btn">
+</form>
